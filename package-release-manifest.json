@@ -1,0 +1,19 @@
+{
+  "schema_version": "release-manifest/v1",
+  "name": "literature-knowledge-wiki",
+  "version": "0.1.0",
+  "status": "public-release-v0.1.0",
+  "license": "MIT",
+  "python": ">=3.10",
+  "entrypoint": "literature-wiki",
+  "public_url": "https://github.com/YonganZhang/literature-knowledge-wiki",
+  "benchmark_data_url": "https://github.com/YonganZhang/deep-discover-benchmark-data",
+  "corpus_included": false,
+  "capabilities": [
+    "visible-allowlist Wiki and graph build",
+    "paper/finding/entity/concept provenance graph",
+    "incremental paper-page reuse",
+    "validation, search, and neighborhood queries"
+  ],
+  "claim_boundary": "The package implements the knowledge structure; inference-benefit claims require separately frozen benchmark evidence."
+}

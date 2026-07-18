@@ -1,0 +1,27 @@
+{
+  "aggregate_sha256": "2ebac259f76d84057baf5c3b47bd84bff9a4e10ca0f900cbd7de9693d82c0436",
+  "copyright_restricted_full_text_included": false,
+  "credentials_included": false,
+  "file_count": 13,
+  "files": {
+    ".github/workflows/tests.yml": "e64886a76c90f79af4d78ff646c8666170d8eca5d26871c24e630bc5b1cf7b88",
+    ".gitignore": "273ca3c1bea4d2bc2857124c9e40761b35d1ec66142675b812488d720155718c",
+    "LICENSE": "d0a52384eaa23ca9bbc902b037910957e08a7eaee11ea6ae68f9528a2f99856f",
+    "README.md": "6feb700b9f10704b7b815abf0ef2f02d0dd71a81d2626a2f0b9ed753e77890f9",
+    "package-release-manifest.json": "3e9259291d9e48afd1cc43aee708196592a0289a343adbe4cd6272be386b6dcc",
+    "pyproject.toml": "7f0d04ebe1cd1bfe42d29ee52bbdd0fe8e5ca5552f56be01d5aa33979e039845",
+    "setup.cfg": "66dd76d0659c0c4e1276081d91c00f975d2c17307bbc88c217cd0fe19bf9bc36",
+    "src/literature_knowledge_wiki/__init__.py": "9d46a285a732b1e2ca73282939026447695c3117b080c9417fe166fa69a59ffa",
+    "src/literature_knowledge_wiki/builder.py": "0f0c1acad9120f355cca8e187cbc739d043ab6aada9be60ef04a0e701ef5ea7e",
+    "src/literature_knowledge_wiki/cli.py": "2ec8cc887679c8327ded2c3eb063c2decc5399add197656177250c7a95f9f7a7",
+    "src/literature_knowledge_wiki/query.py": "9ade7bd87ddb67ac077fbc40439014db229b4b2f39cf8c5f4bd7cf5bbb4aff2f",
+    "src/literature_knowledge_wiki/schema.py": "e5fb2a421f7cc1ca468e9130457a1ad758ad7f8caffbec8c4cf632c732f112ce",
+    "tests/test_wiki.py": "3d3c5773fe93c95f5e5dc17b25a56c20ecb487829366702cf252135dac1dc551"
+  },
+  "generated_at": "2026-07-19",
+  "kind": "source-code",
+  "raw_provider_responses_included": false,
+  "release": "storyline-v4.1",
+  "schema_version": "deep-discover-public-release/v1",
+  "total_bytes": 42105
+}
